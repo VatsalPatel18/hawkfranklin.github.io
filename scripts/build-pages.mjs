@@ -51,6 +51,7 @@ const supportPages = [
 const rootAssets = [
   'CNAME',
   'robots.txt',
+  'llms.txt',
   'ACLIS_logo.png',
   'Abhijeet Patel.jpg',
   'Ananya_Pal.jpg',
@@ -177,6 +178,8 @@ async function validateOutput() {
   const expectedHtml = new Set([...indexablePages, ...supportPages]);
   const errors = [];
 
+  if (!outputFileSet.has('llms.txt')) errors.push('Missing llms.txt from production artifact');
+
   for (const page of outputHtml) {
     if (!expectedHtml.has(page)) errors.push(`Unexpected HTML in artifact: ${page}`);
   }
@@ -211,6 +214,9 @@ async function validateOutput() {
   const referencePattern = /\b(?:href|src|poster)=["']([^"']+)["']/gi;
   for (const page of outputHtml) {
     const html = await readFile(outputPath(page), 'utf8');
+    if (html.includes('contact@hawkfranklin.in')) {
+      errors.push(`Legacy contact email remains in ${page}`);
+    }
     for (const match of html.matchAll(referencePattern)) {
       const target = localTarget(match[1], page);
       if (target && !outputFileSet.has(target)) {

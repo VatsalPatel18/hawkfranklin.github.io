@@ -9,6 +9,7 @@
     content="HFR is a deep-tech research company turning frontier AI into clinical-grade products. Starting in healthcare and medical devices, expanding to genomics and computational biology." />
   <meta name="theme-color" content="#0f172a" />
   <link rel="canonical" href="https://hawkfranklin.in/" />
+  <link rel="alternate" type="text/plain" href="https://hawkfranklin.in/llms.txt" title="HawkFranklin Research information for AI systems" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="HawkFranklin Research" />
   <meta property="og:title" content="HawkFranklin Research — Deep-Tech AI Research & Development Partner" />
@@ -22,11 +23,46 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "HawkFranklin Research",
-      "url": "https://hawkfranklin.in/",
-      "logo": "https://hawkfranklin.in/assets/img/HawkFranklin_Aug23.transparent.png",
-      "description": "Applied AI research and product engineering for healthcare, medical technology, genomics, and computational biology."
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://hawkfranklin.in/#website",
+          "url": "https://hawkfranklin.in/",
+          "name": "HawkFranklin Research",
+          "publisher": { "@id": "https://hawkfranklin.in/#organization" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://hawkfranklin.in/#organization",
+          "name": "HawkFranklin Research",
+          "legalName": "HawkFranklin Research (OPC) Private Limited",
+          "url": "https://hawkfranklin.in/",
+          "logo": "https://hawkfranklin.in/assets/img/HawkFranklin_Aug23.transparent.png",
+          "email": "contact@hawkfranklin.eu",
+          "telephone": "+372 5346 3295",
+          "description": "The India-focused applied research branch within HawkFranklin OÜ, working across healthcare AI, medical technology, genomics, computational biology and autonomous systems.",
+          "parentOrganization": {
+            "@type": "Organization",
+            "@id": "https://hawkfranklin.eu/#organization",
+            "name": "HawkFranklin OÜ",
+            "legalName": "HawkFranklin OÜ",
+            "identifier": "17558108",
+            "url": "https://hawkfranklin.eu/",
+            "sameAs": "https://ariregister.rik.ee/eng/company/17558108/HawkFranklin-O%C3%9C",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Ahtri tn 12",
+              "postalCode": "15551",
+              "addressLocality": "Tallinn",
+              "addressCountry": "EE"
+            }
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/hawk-franklin-research",
+            "https://github.com/HawkFranklin-Research"
+          ]
+        }
+      ]
     }
   </script>
   <script>
@@ -810,7 +846,19 @@
         </div>
       </div>
       <div class="border-t border-dark-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-        <p class="text-sm text-dark-400">© <span id="year"></span> HawkFranklin Research. All rights reserved.</p>
+        <div class="text-center md:text-left">
+          <p class="text-sm text-dark-400">© <span id="year"></span> HawkFranklin Research. All rights reserved.</p>
+          <p class="mt-2 text-xs leading-relaxed text-dark-400">
+            HawkFranklin OÜ · Ahtri tn 12, 15551 Tallinn, Estonia ·
+            <a href="tel:+37253463295" class="hover:text-white">+372 5346 3295</a> ·
+            <a href="mailto:contact@hawkfranklin.eu" class="hover:text-white">contact@hawkfranklin.eu</a>
+          </p>
+          <p class="mt-2 max-w-2xl text-xs leading-relaxed text-dark-400">
+            The India-focused research branch within HawkFranklin OÜ ·
+            <a href="https://hawkfranklin.eu/" class="hover:text-white">European office</a> ·
+            <a href="https://ariregister.rik.ee/eng/company/17558108/HawkFranklin-O%C3%9C" class="hover:text-white" rel="noopener noreferrer">Official company record</a>
+          </p>
+        </div>
         <div class="flex space-x-6 mt-4 md:mt-0">
           <a href="privacy.html" class="text-sm text-dark-400 hover:text-white">Privacy</a>
           <a href="#" class="text-sm text-dark-400 hover:text-white">Terms</a>

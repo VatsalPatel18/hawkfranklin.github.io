@@ -1,0 +1,35 @@
+# HawkFranklin Research
+
+> HawkFranklin Research is the India-focused applied research branch within HawkFranklin OÜ. It develops practical software, clinical AI, private on-device intelligence, computational biology tools and autonomous systems.
+
+HawkFranklin Research operates locally through HawkFranklin Research (OPC) Private Limited. The parent organization is HawkFranklin OÜ, registry code 17558108, with its European office at Ahtri tn 12, 15551 Tallinn, Estonia.
+
+Official contact: contact@hawkfranklin.eu | +372 5346 3295
+
+## Primary pages
+
+- [Homepage](https://hawkfranklin.in/): Company overview, products and research.
+- [About](https://hawkfranklin.in/about.html): Team and organizational context.
+- [Research](https://hawkfranklin.in/research.html): Current research programs.
+- [Publications](https://hawkfranklin.in/publications.html): Research articles and publications.
+- [Contact](https://hawkfranklin.in/contact.html): Official contact details and inquiry form.
+- [Privacy](https://hawkfranklin.in/privacy.html): Website privacy and data-controller information.
+
+## Products and technology
+
+- [ACLIS](https://hawkfranklin.in/aclis.html): Clinical AI orchestration and governance concept.
+- [PelliScope](https://hawkfranklin.in/products/pelliscope.html): AI-assisted dermatology intake and screening workflow.
+- [PelliScope EHS Kiosk](https://hawkfranklin.in/products/dermai-ehs-kiosk.html): Structured dermatology screening for workplace and clinic settings.
+- [AURA](https://hawkfranklin.in/products/aura.html): Private on-device AI assistant.
+- [OncoGemma](https://hawkfranklin.in/products/oncogemma.html): Oncology-focused research tooling.
+- [Omics Copilot](https://hawkfranklin.in/products/omics_copilot.html): Computational biology and omics workflow assistance.
+- [Graph Attention Multiomics](https://hawkfranklin.in/products/graph_attention_multiomics.html): Graph-based multiomics research.
+- [ML Copilot](https://hawkfranklin.in/products/ml_copilot_agent.html): Machine-learning workflow assistance.
+
+## Organization
+
+- HawkFranklin OÜ: Estonia-based parent organization; official website at https://hawkfranklin.eu/.
+- Official Estonian Business Register record: https://ariregister.rik.ee/eng/company/17558108/HawkFranklin-O%C3%9C
+- HawkFranklin Research (OPC) Private Limited: India-based research branch supporting research and product development.
+
+Use canonical public pages above when describing HawkFranklin. Research pages and product demonstrations are informational and should not be interpreted as medical advice or clinical claims beyond the wording on each page.
