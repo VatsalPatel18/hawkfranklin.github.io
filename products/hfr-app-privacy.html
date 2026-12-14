@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HawkFranklin App Privacy Policy | HawkFranklin Research</title>
+    <meta name="description" content="Privacy policy for the HawkFranklin clinical research and internal survey application, covering Firebase authentication, clinician verification, study data, and account deletion." />
+    <link rel="canonical" href="https://hawkfranklin.in/products/hfr-app-privacy.html" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="../assets/css/theme.css" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --hfr-void: #020617;
+            --hfr-surface: #0f172a;
+            --hfr-border: #1e293b;
+            --hfr-accent: #6366f1;
+            --hfr-glow: #818cf8;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: var(--hfr-void); color: #e2e8f0; overflow-x: hidden; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Lexend', sans-serif; }
+        .glass-card { background: rgba(30, 41, 59, 0.5); backdrop-filter: blur(12px); border: 1px solid rgba(148, 163, 184, 0.1); }
+        .policy-section h2 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+        .policy-section p, .policy-section ul { margin-bottom: 0.75rem; }
+    </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="../" class="flex items-center gap-3" aria-label="HawkFranklin Research">
+                <img src="../assets/img/HawkFranklin_Aug23.transparent.png" alt="HFR" class="h-9 w-auto brightness-0 invert opacity-90" />
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-base font-semibold text-slate-300">
+                <a href="../" class="hover:text-white transition">Home</a>
+                <a href="../#products" class="hover:text-white transition">Products</a>
+                <a href="../research.html" class="hover:text-white transition">Research</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="glass-card rounded-2xl p-8 md:p-12">
+            <div class="mb-8">
+                <h1 class="text-3xl md:text-4xl font-bold text-white">HawkFranklin App Privacy Policy</h1>
+                <p class="text-slate-400 mt-2">Effective date: December 14, 2026 &middot; Package: <code class="text-indigo-300">com.hawkfranklin.hawkfranklin</code></p>
+            </div>
+
+            <div class="policy-section text-slate-300 text-sm leading-7">
+                <p>
+                    HawkFranklin Research ("HawkFranklin", "we", "us") operates the <strong>HawkFranklin</strong> Android application
+                    and companion web portal for authorized employees, researchers, and verified clinicians participating in
+                    internal clinical validation studies, structured case evaluations, and research surveys.
+                </p>
+
+                <h2 class="text-white text-xl font-semibold">1. Information We Collect</h2>
+                <ul class="list-disc list-inside text-slate-300">
+                    <li><strong>Account &amp; Authentication Information:</strong> Email address, display name, and authentication identifiers managed via Google Firebase Authentication (Email/Password or Google Sign-In).</li>
+                    <li><strong>Clinician &amp; Employee Verification Profile:</strong> Full name, age, phone number, professional qualification/degree, institutional affiliation, clinician status, and a user-uploaded credential or ID document (PDF or image) used strictly for admin verification.</li>
+                    <li><strong>Research Evaluation &amp; Survey Responses:</strong> Structured case ratings, probability distributions, survey answers, append-only response revisions, timestamps, and app client version submitted after accepting study-specific consent.</li>
+                    <li><strong>No Patient Identifiers:</strong> Users are prohibited from entering patient names, medical record numbers, or other direct patient identifiers into response fields.</li>
+                </ul>
+
+                <h2 class="text-white text-xl font-semibold">2. How We Use Information</h2>
+                <ul class="list-disc list-inside text-slate-300">
+                    <li>Authenticate authorized staff and verify clinician qualifications before granting access to live research studies.</li>
+                    <li>Store and audit structured evaluation responses and revision histories for scientific validation and dataset quality improvement.</li>
+                    <li>Maintain application reliability, access control, and security compliance.</li>
+                </ul>
+
+                <h2 class="text-white text-xl font-semibold">3. Advertising &amp; Data Sharing</h2>
+                <ul class="list-disc list-inside text-slate-300">
+                    <li><strong>No Ads / No Advertising ID:</strong> The app contains no advertisements, strips the Android Advertising ID (<code>AD_ID</code>) permission, and never sells or shares user data for advertising or marketing.</li>
+                    <li><strong>Service Providers:</strong> Data is stored and processed on Google Firebase (Authentication, Cloud Firestore, Cloud Storage) under strict security rules restricting access to the account owner and authorized HawkFranklin administrators.</li>
+                </ul>
+
+                <h2 class="text-white text-xl font-semibold">4. Data Security &amp; Encryption</h2>
+                <p>
+                    All data transmitted between the HawkFranklin Android app and Firebase is encrypted in transit using TLS/HTTPS.
+                    Access to user profiles, uploaded credentials, and study responses is enforced by role-based Firestore and Cloud Storage security rules.
+                </p>
+
+                <h2 class="text-white text-xl font-semibold">5. Data Retention &amp; Account Deletion</h2>
+                <p>
+                    You may request deletion of your account and personal verification records at any time.
+                    See our <a href="hfr-app-account-deletion.html" class="text-indigo-400 underline hover:text-indigo-300">Account &amp; Data Deletion Instructions</a>
+                    or email <strong>contact@hawkfranklin.eu</strong>.
+                </p>
+
+                <h2 class="text-white text-xl font-semibold">6. Children's Privacy</h2>
+                <p>
+                    The HawkFranklin app is intended exclusively for adult professionals, clinicians, and authorized company personnel (18+).
+                    We do not knowingly collect personal data from children under 13 (or the applicable age of digital consent).
+                </p>
+
+                <h2 class="text-white text-xl font-semibold">7. Related Legal Documents &amp; Contact</h2>
+                <p>
+                    Please also review our <a href="hfr-app-terms.html" class="text-indigo-400 underline hover:text-indigo-300">Terms &amp; Conditions</a>
+                    and <a href="hfr-app-account-deletion.html" class="text-indigo-400 underline hover:text-indigo-300">Account Deletion Policy</a>.<br />
+                    <strong>HawkFranklin Research</strong><br />
+                    Email: contact@hawkfranklin.eu
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 pt-10 pb-8 text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-t border-slate-900 pt-6 flex flex-col md:flex-row justify-between items-center text-xs text-slate-600">
+                <p>&copy; <span id="year"></span> HawkFranklin Research. All rights reserved.</p>
+                <p class="flex gap-4">
+                    <a href="hfr-app-terms.html" class="hover:text-indigo-400 transition">Terms &amp; Conditions</a>
+                    <a href="hfr-app-account-deletion.html" class="hover:text-indigo-400 transition">Account Deletion</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

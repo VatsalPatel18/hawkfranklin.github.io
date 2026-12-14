@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HawkFranklin App Account &amp; Data Deletion | HawkFranklin Research</title>
+    <meta name="description" content="Instructions to request deletion of your HawkFranklin Research app account, verification credentials, and personal profile data." />
+    <link rel="canonical" href="https://hawkfranklin.in/products/hfr-app-account-deletion.html" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="../assets/css/theme.css" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --hfr-void: #020617;
+            --hfr-surface: #0f172a;
+            --hfr-border: #1e293b;
+            --hfr-accent: #6366f1;
+            --hfr-glow: #818cf8;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: var(--hfr-void); color: #e2e8f0; overflow-x: hidden; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Lexend', sans-serif; }
+        .glass-card { background: rgba(30, 41, 59, 0.5); backdrop-filter: blur(12px); border: 1px solid rgba(148, 163, 184, 0.1); }
+        .policy-section h2 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+        .policy-section p, .policy-section ul { margin-bottom: 0.75rem; }
+    </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="../" class="flex items-center gap-3" aria-label="HawkFranklin Research">
+                <img src="../assets/img/HawkFranklin_Aug23.transparent.png" alt="HFR" class="h-9 w-auto brightness-0 invert opacity-90" />
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-base font-semibold text-slate-300">
+                <a href="../" class="hover:text-white transition">Home</a>
+                <a href="../#products" class="hover:text-white transition">Products</a>
+                <a href="../research.html" class="hover:text-white transition">Research</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="glass-card rounded-2xl p-8 md:p-12">
+            <div class="mb-8">
+                <h1 class="text-3xl md:text-4xl font-bold text-white">HawkFranklin App Account &amp; Data Deletion</h1>
+                <p class="text-slate-400 mt-2">Effective date: December 14, 2026 &middot; Package: <code class="text-indigo-300">com.hawkfranklin.hawkfranklin</code></p>
+            </div>
+
+            <div class="policy-section text-slate-300 text-sm leading-7">
+                <p>
+                    Users of the <strong>HawkFranklin</strong> Android app and web portal may request deletion of their account
+                    and associated personal information at any time.
+                </p>
+
+                <h2 class="text-white text-xl font-semibold">How to Request Account Deletion</h2>
+                <ol class="list-decimal list-inside text-slate-300 space-y-2 mb-4">
+                    <li>Send an email to <strong>contact@hawkfranklin.eu</strong> from your registered email address.</li>
+                    <li>Use the subject line: <strong>HawkFranklin App Account Deletion Request</strong>.</li>
+                    <li>Include your registered email address and full name so we can verify account ownership.</li>
+                </ol>
+
+                <h2 class="text-white text-xl font-semibold">What Data Is Deleted</h2>
+                <ul class="list-disc list-inside text-slate-300">
+                    <li>Your Firebase Authentication account and sign-in credentials.</li>
+                    <li>Your personal profile record (name, email, phone number, age, qualification, affiliation).</li>
+                    <li>Your clinician verification application records and any uploaded credential PDF/image files in Cloud Storage.</li>
+                </ul>
+
+                <h2 class="text-white text-xl font-semibold">What Data May Be Retained</h2>
+                <p>
+                    Previously submitted clinical study ratings and survey answers may be retained in <strong>de-identified</strong>
+                    form (stripped of your name, email, and account identifier) where required for scientific reproducibility and
+                    research audit integrity. Security audit logs required for compliance may be retained for up to 180 days.
+                </p>
+
+                <h2 class="text-white text-xl font-semibold">Processing Timeline</h2>
+                <p>
+                    Verified deletion requests are completed within <strong>30 days</strong>, and confirmation is sent to your email address.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-950 border-t border-slate-900 pt-10 pb-8 text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-t border-slate-900 pt-6 flex flex-col md:flex-row justify-between items-center text-xs text-slate-600">
+                <p>&copy; <span id="year"></span> HawkFranklin Research. All rights reserved.</p>
+                <p class="flex gap-4">
+                    <a href="hfr-app-privacy.html" class="hover:text-indigo-400 transition">Privacy Policy</a>
+                    <a href="hfr-app-terms.html" class="hover:text-indigo-400 transition">Terms &amp; Conditions</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
